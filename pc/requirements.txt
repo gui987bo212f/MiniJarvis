@@ -1,0 +1,4 @@
+anthropic
+pyserial
+faster-whisper
+numpy
